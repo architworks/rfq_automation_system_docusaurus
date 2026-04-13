@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunktenderlens_docs=self.webpackChunktenderlens_docs||[]).push([["3042"],{9945(e,s,c){c.d(s,{createArchitectureServices:()=>r.S});var r=c(3927);c(1229)}}]);
